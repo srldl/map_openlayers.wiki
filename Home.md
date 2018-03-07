@@ -13,8 +13,8 @@ You can find the **projection** at the correct spatial reference pages f.ex. htt
 
          var origin = [-28567900,32567900];
 
-You need to find the center coord for your map , I found mine under http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, search for "Origin" - here X: -2.85679E7
-Y: 3.25679E7. If origin is not available, it can be found alternatively by generating from the projection extent.
+You need to find the center coord (**origin**) for your map , I found mine under http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, search for "Origin" - here X: -2.85679E7
+Y: 3.25679E7. If origin is not available, it can be found alternatively by generating it from the projection extent.
 
          var resolutions = [21674.7100160867,10837.35500804335,5418.677504021675,2709.3387520108377,1354.6693760054188,677.3346880027094,338.6673440013547,169.33367200067735,84.66683600033868,42.33341800016934];
          var matrixIds = [0,1,2,3,4,5,6,7,8,9]
@@ -44,13 +44,13 @@ Then set up the WTMS service:
 
 _url_ link can be found under service information http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, "WTMS" upper left corner, the getCapabiblities.
 
-_layer_ can be found under the WTMS getCapabilities pages, <Layer><ows:Identifier>.
+**layer** can be found under the WTMS getCapabilities pages, <Layer><ows:Identifier>.
 
-_matrixSet_ look for <TileMatrixSetLink><TileMatrixSet>
+**matrixSet** look for <TileMatrixSetLink><TileMatrixSet>
 
-_format_ Back to http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer page, look for format, here MIXED which translates to image/jpgpng (or image%2Fjpgpng used in the HTTP GET request).
+**format** Back to http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer page, look for format, here it is MIXED which translates to image/jpgpng (or image%2Fjpgpng used in the HTTP GET request).
 
-_style_  Can be set to default
+**style**  Can be set to _default_
 
 
 
