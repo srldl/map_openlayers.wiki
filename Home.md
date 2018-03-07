@@ -50,6 +50,22 @@ _url_ link can be found under service information http://vilhelm.npolar.no/arcgi
 
 **style**  Can be set to _default_
 
+Finally, set up display:
+    var map = new ol.Map({
+       layers:[layer],
+       target: 'map',
+       controls: ol.control.defaults({
+       attributionOptions: {
+          collapsible: false
+       }
+       }),
+       view: new ol.View({
+          projection: projection,
+          center: ol.proj.transform([0, -90], 'EPSG:4326', EPSG),
+          zoom: 4
+      })
+      });
+
 
 
 
