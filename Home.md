@@ -5,8 +5,13 @@ Walk through:
        var EPSG = 'EPSG:32761'; // Antarctic - WGS 84 / UPS South 
 
        proj4.defs(EPSG, "+proj=stere +lat_0=-90 +lat_ts=-90 +lon_0=0 +k=0.994 +x_0=2000000 +y_0=2000000 +ellps=WGS84+datum=WGS84 +units=m +no_defs");
+   
+      var projection = ol.proj.get(EPSG);
 
 You can find the projection at the correct spatial reference pages f.ex. http://spatialreference.org/ref/epsg/wgs-84-ups-south/ under "Proj4js format"
+
+
+
 
 
 Full code:
