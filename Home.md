@@ -44,11 +44,11 @@ Y: 3.25679E7
            format: 'image%2Fjpg',
            projection: projection,
            tileGrid: new ol.tilegrid.WMTS({
-           origin: origin,
-           resolutions: resolutions,
-           matrixIds: matrixIds
-       }),
-      style: 'default'
+                origin: origin,
+                resolutions: resolutions,
+                matrixIds: matrixIds
+          }),
+          style: 'default'
       })
      });
 
