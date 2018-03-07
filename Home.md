@@ -67,12 +67,7 @@ Finally, set up display:
       })
       });
 
-
-
-
-
-
-
+You want the view as in your projection, thus include projection and you need to transform your map center coord from EPSG:4326 (standard view mode in OpenLayers) to your wanted projection. Also remember to switch lat and long since OpenLayers read coord in the opposite way...
 
 
 **Full code:**
@@ -123,4 +118,4 @@ Finally, set up display:
        })
     });
 
-You want the view as in your projection, thus include projection and you need to transform your map center coord from EPSG:4326 (standard view mode in OpenLayers) to your wanted projection. Also remember to switch lat and long since OpenLayers read coord in the opposite way...
+
