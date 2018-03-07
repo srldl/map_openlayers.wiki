@@ -14,7 +14,14 @@ You can find the projection at the correct spatial reference pages f.ex. http://
          var origin = [-28567900,32567900];
 
 You need to find the center coord for your map , I found mine under http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, search for "Origin" - here X: -2.85679E7
-Y: 3.25679E7 
+Y: 3.25679E7. If origin is not available, it can be found alternatively by generating from the projection extent.
+
+         var resolutions = [21674.7100160867,10837.35500804335,5418.677504021675,2709.3387520108377,1354.6693760054188,677.3346880027094,338.6673440013547,169.33367200067735,84.66683600033868,42.33341800016934];
+         var matrixIds = [0,1,2,3,4,5,6,7,8,9]
+
+Resolutions can be found under "Tile info", see http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer where all levels are described with resolutions and level id (10 levels = matrixIds array). Resolutions array starts with level 0.
+
+
 
 
 
