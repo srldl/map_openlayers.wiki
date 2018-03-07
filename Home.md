@@ -42,11 +42,17 @@ Then set up the WTMS service:
         })
       });
 
-"url": link can be found under service information http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, "WTMS" upper left corner, the getCapabiblities.
+_url_ link can be found under service information http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, "WTMS" upper left corner, the getCapabiblities.
 
-"layer": can be found under the WTMS getCapabilities pages, <Layer><ows:Identifier>.
+_layer_ can be found under the WTMS getCapabilities pages, <Layer><ows:Identifier>.
 
-"matrixSet": look for <TileMatrixSetLink><TileMatrixSet>
+_matrixSet_ look for <TileMatrixSetLink><TileMatrixSet>
+
+_format_ Back to http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer page, look for format, here MIXED which translates to image/jpgpng (or image%2Fjpgpng used in the HTTP GET request).
+
+_style_  Can be set to default
+
+
 
 
 
