@@ -26,6 +26,8 @@ Resolutions can be found under "Tile info", see http://vilhelm.npolar.no/arcgis/
 
 
 
+
+
 **Full code:**
 
         var EPSG = 'EPSG:32761'; // Antarctic - WGS 84 / UPS South 
