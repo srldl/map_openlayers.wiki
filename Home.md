@@ -21,6 +21,8 @@ Y: 3.25679E7. If origin is not available, it can be found alternatively by gener
 
 Resolutions can be found under "Tile info", see http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer where all levels are described with resolutions and level id (10 levels = matrixIds array). Resolutions array starts with level 0.
 
+Then set up the WTMS service:
+
        var url = "http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer/WMTS";
 
        var layer = new ol.layer.Tile({
@@ -40,6 +42,11 @@ Resolutions can be found under "Tile info", see http://vilhelm.npolar.no/arcgis/
         })
       });
 
+"url": link can be found under service information http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, "WTMS" upper left corner, the getCapabiblities.
+
+"layer": can be found under the WTMS getCapabilities pages, <Layer><ows:Identifier>.
+
+"matrixSet": look for <TileMatrixSetLink><TileMatrixSet>
 
 
 
