@@ -8,7 +8,7 @@ Walk through:
    
        var projection = ol.proj.get(EPSG);
 
-You can find the projection at the correct spatial reference pages f.ex. http://spatialreference.org/ref/epsg/wgs-84-ups-south/ under "Proj4js format"
+You can find the **projection** at the correct spatial reference pages f.ex. http://spatialreference.org/ref/epsg/wgs-84-ups-south/ under "Proj4js format"
 
 
          var origin = [-28567900,32567900];
