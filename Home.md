@@ -51,6 +51,7 @@ _url_ link can be found under service information http://vilhelm.npolar.no/arcgi
 **style**  Can be set to _default_
 
 Finally, set up display:
+
     var map = new ol.Map({
        layers:[layer],
        target: 'map',
