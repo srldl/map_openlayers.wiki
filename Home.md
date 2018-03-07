@@ -11,6 +11,11 @@ Walk through:
 You can find the projection at the correct spatial reference pages f.ex. http://spatialreference.org/ref/epsg/wgs-84-ups-south/ under "Proj4js format"
 
 
+         var origin = [-28567900,32567900];
+
+You need to find the center coord for your map , I found mine under http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer, search for "Origin" - here X: -2.85679E7
+Y: 3.25679E7 
+
 
 
 
