@@ -1,4 +1,4 @@
-**How to use NPI maps WMTS service with OpenLayers**
+
 
 Walk through:
 
