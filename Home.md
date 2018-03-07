@@ -21,6 +21,25 @@ Y: 3.25679E7. If origin is not available, it can be found alternatively by gener
 
 Resolutions can be found under "Tile info", see http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer where all levels are described with resolutions and level id (10 levels = matrixIds array). Resolutions array starts with level 0.
 
+       var url = "http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer/WMTS";
+
+       var layer = new ol.layer.Tile({
+          source: new ol.source.WMTS({
+            attributions: '© Norwegian Polar Institute',
+            url: url,
+            layer: 'Basisdata_Intern_NP_Antarktis_WMTS_3031',
+            matrixSet: 'default028mm',
+            format: 'image%2Fjpgpng',
+            projection: projection,
+            tileGrid: new ol.tilegrid.WMTS({
+               origin: origin,
+               resolutions: resolutions,
+               matrixIds: matrixIds
+           }),
+           style: 'default'
+        })
+      });
+
 
 
 
