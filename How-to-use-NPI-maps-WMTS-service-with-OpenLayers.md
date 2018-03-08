@@ -1,5 +1,6 @@
 First, service GetTile should be checked to make sure the service is up and running (it should!). Feed your browser with this URL:
 
+
         vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer/WMTS/?
 	Service=WMTS&Request=GetTile&Version=1.0.0&
 	layer=Basisdata_Intern_NP_Antarktis_WMTS_3031&
@@ -11,7 +12,7 @@ First, service GetTile should be checked to make sure the service is up and runn
 	TileRow=4
       
 
-If you see a map tile now you have gotten the right address!
+If you see a map tile now you have the right address. If not, complain..
 
 Walk through:
 
