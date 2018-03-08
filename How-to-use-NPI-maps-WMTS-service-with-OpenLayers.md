@@ -12,7 +12,7 @@ First, service GetTile should be checked to make sure the service is up and runn
 	TileRow=4
       
 
-If you see a map tile now you have the right address. If not, complain..
+If you see a map tile now you have the right address. If not, something is wrong with your address or service is not up (complain to NPI)..
 
 Walk through:
 
