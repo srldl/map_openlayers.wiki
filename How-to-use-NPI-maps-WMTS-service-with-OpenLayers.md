@@ -6,7 +6,7 @@ First, service GetTile should be checked to make sure the service is up and runn
     
       
 
-If you see a map tile now you have the right address. If not, something is wrong with your address or service is not up.
+If you see a map tile now you have the right address. If not, something is wrong with your url or the GetTile service is not up.
 
 Walk through:
 
