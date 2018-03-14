@@ -1,15 +1,9 @@
 First, service GetTile should be checked to make sure the service is up and running (it should!). Feed your browser with this URL:
 
+        http://geodata.npolar.no/arcgis/rest/services/Basisdata/NP_Basiskart_Svalbard_WMTS_25833/MapServer/WMTS/?   Service=WMTS&Request=GetTile&Version=1.0.0&layer=Basisdata_NP_Basiskart_Svalbard_WMTS_25833&style=default&Format=image/jpgpng&tilematrixset=default028mm&TileMatrix=0&TileCol=1&TileRow=0
 
-    http://vilhelm.npolar.no/arcgis/rest/services/Basisdata_Intern/NP_Antarktis_WMTS_3031/MapServer/WMTS/?
-	Service=WMTS&Request=GetTile&Version=1.0.0&
-	layer=Basisdata_Intern_NP_Antarktis_WMTS_3031&
-	style=default&
-	Format=image/jpgpng&
-	tilematrixset=default028mm&
-	TileMatrix=0&
-	TileCol=4&
-	TileRow=4
+
+    
       
 
 If you see a map tile now you have the right address. If not, something is wrong with your address or service is not up.
